@@ -119,7 +119,17 @@ def compact(svg):
     return re.sub(r' d="([^"]+)"', one, svg)
 
 
+FLOW = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'flow.json')))
+# The page opens as one quick wave: the banner, then each picture under it a moment behind the last. Every picture has its own clock
+# that starts when it loads, so flow.json says how many seconds each one waits. Pictures further down than a first screen just stay put,
+# because a browser can show an entrance's empty first frame when they are scrolled to.
+
+
 def save(name, w, h, body, css='', title=''):
+    start = FLOW.get(re.sub('-(phone|dark|light)$', '', name))
+    if start is not None:  # the banner has its own opening. The buttons slide up from their bottom edge, the bigger pictures rise and fade in
+        css += f'.enter{{animation:enter .75s cubic-bezier(.16,1,.3,1) {start}s backwards}}@keyframes enter{{from{{' + (move(0, h) if name.startswith('link-') else 'opacity:0;' + move(0, 56)) + '}}'
+        body = f'<g class="enter">{body}</g>'
     body = compact(body)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{title}">'
            f'<title>{title}</title><style>{css}{STILL}</style>{body}</svg>')
