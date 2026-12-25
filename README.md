@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
-    <img src="assets/hero.svg" width="100%" alt="Hi, I'm Leo. I design, build and look after websites for local businesses. Full-stack developer in North Devon, founder of XLeo, IT Systems and Operations Engineer, and a first class Software Engineering graduate.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/hero-phone.svg">
+    <img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/hero.svg" width="100%" alt="Hi, I'm Leo. I design, build and look after websites for local businesses. Full-stack developer in North Devon, founder of XLeo, IT Systems and Operations Engineer, and a first class Software Engineering graduate.">
   </picture>
 </p>
 
