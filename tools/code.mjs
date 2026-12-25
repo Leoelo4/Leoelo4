@@ -5,6 +5,8 @@ import fs from 'node:fs';
 
 const out = process.argv[2];
 const L = JSON.parse(fs.readFileSync(new URL('./letters.json', import.meta.url), 'utf8'));
+const wait = JSON.parse(fs.readFileSync(new URL('./flow.json', import.meta.url), 'utf8')).code; // its turn as the page opens, see build.py
+const enter = `.enter{animation:enter .75s cubic-bezier(.16,1,.3,1) ${wait}s backwards}@keyframes enter{from{opacity:0;transform:translateY(56px)}}`;
 
 // ── are they online? each site gets three tries before it is marked as not answering ──
 const SITES = [['xleo.dev', 'https://xleo.dev'], ['portal.xleo.dev', 'https://portal.xleo.dev'], ['mmmbacon.co.uk', 'https://mmmbacon.co.uk'], ['studiotwenty.co.uk', 'https://www.studiotwenty.co.uk']];
@@ -119,7 +121,7 @@ function panel(name, w, h, phone) {
   b += tick + (phone ? T(said, 16, m + 32, ty, WHITE, 'body') + T(`Checked ${today}`, 15, m + 32, ty + 23, DIM, 'body') : (() => { const a = text(`${said}.`, 16.5, m + 25, ty, WHITE, 'body'); return a.svg + T(`Checked ${today}`, 16.5, m + 25 + a.wide + 8, ty, DIM, 'body'); })());
   const glyphs = [...used].map((ch) => `<path id="${id(ch)}" d="${L.mono[ch][1]}"/>`).join('');
   const alt = `From idea to live. A few lines of code build a website piece by piece: the design, a photo, a button and the phone version, then it goes live. ${said}, checked ${today}.`;
-  fs.writeFileSync(`${out}/${name}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${alt}"><title>${alt}</title><style>${css}@media (prefers-reduced-motion:reduce){*{animation:none!important}.shine{display:none}}</style><defs>${glyphs}</defs>${b}</g></svg>\n`);
+  fs.writeFileSync(`${out}/${name}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${alt}"><title>${alt}</title><style>${css}${enter}@media (prefers-reduced-motion:reduce){*{animation:none!important}.shine{display:none}}</style><defs>${glyphs}</defs><g class="enter">${b}</g></g></svg>\n`);
   return `${w}x${h}`;
 }
 fs.mkdirSync(out, { recursive: true });
