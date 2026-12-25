@@ -1,72 +1,72 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
+    <img src="assets/hero.svg" width="100%" alt="Hi, I'm Leo. I design, build and look after websites for local businesses. Full-stack developer in North Devon, founder of XLeo, IT Systems and Operations Engineer, and a first class Software Engineering graduate.">
+  </picture>
+</p>
 
-<img src="header.svg" alt="Hi, I'm Leo. Software Engineering graduate and aspiring developer." width="100%"/>
+<p align="center">
+  <a href="https://xleo.dev"><picture><source media="(max-width: 600px)" srcset="assets/link-site-phone.svg"><img src="assets/link-site.svg" alt="My website: xleo.dev"></picture></a>
+  <a href="mailto:xleo.dev@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/link-email-phone.svg"><img src="assets/link-email.svg" alt="Email me: xleo.dev@gmail.com"></picture></a>
+  <a href="https://xleo.dev/website-check/"><picture><source media="(max-width: 600px)" srcset="assets/link-check-phone.svg"><img src="assets/link-check.svg" alt="Free website check: how fast is yours?"></picture></a>
+</p>
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/code-phone.svg">
+    <img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/code.svg" width="100%" alt="From idea to live: a few lines of code build a website piece by piece, then it goes live. Below, a check that my sites are online.">
+  </picture>
+</p>
 
-## ❯ Connect with me
+<br>
 
-<div align="center">
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/title-work-dark.svg">
+    <img src="assets/title-work-light.svg" alt="Sites that earn attention.">
+  </picture>
+</h3>
 
-[![Website](https://img.shields.io/badge/XLEO.DEV-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff&labelColor=0d1117&color=1f6feb)](https://xleo.dev)
-[![Email](https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff&labelColor=0d1117&color=1f6feb)](mailto:Leo.mills1709@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff&labelColor=0d1117&color=1f6feb)](https://github.com/Leoelo4)
-![Profile views](https://komarev.com/ghpvc/?username=Leoelo4&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS&labelColor=0d1117)
+Two North Devon businesses, live right now, and the portal I built so their owners can ask for changes and see what's happening.
 
-</div>
+<p align="center">
+  <a href="https://mmmbacon.co.uk/"><img src="assets/sandwich.svg" width="420" alt="The Sandwich Shop, a takeaway in Ilfracombe: a menu, live opening hours and online ordering."></a>
+  <a href="https://www.studiotwenty.co.uk/"><img src="assets/studio20.svg" width="420" alt="Studio 20, a gym in Ilfracombe: classes, memberships and an area for staff."></a>
+  <a href="https://xleo.dev/client-portal/"><picture><source media="(max-width: 600px)" srcset="assets/portal-phone.svg"><img src="assets/portal.svg" width="844" alt="Client portal: every client gets a login to ask for changes, check their website is online and read a monthly report. Node, Express, SQLite and Stripe. Example client shown."></picture></a>
+</p>
 
-## ❯ About me
+<br>
 
-- 🎓 **1st Class Software Engineering graduate**
-- 👨‍💻 **Aspiring developer**, building projects and sharpening my skills as I go
-- 🖥️ **Computer enthusiast**, always curious how things work under the hood
-- 🎨 Designing in **Figma** and planning in **Trello**
-- 🎯 Next on my list: **React, C#, C++, Unreal Engine, Java & Lua**
-- 📫 Want to talk code? Reach me at [xleo.dev@gmail.com](mailto:xleo.dev@gmail.com)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/stack-phone.svg">
+    <img src="assets/stack.svg" width="100%" alt="One person, start to finish. Design: Figma, HTML, CSS, GSAP, Three.js. Build: JavaScript, TypeScript, React, Next.js, Node.js, Python, PHP. Store: PostgreSQL, MySQL, SQLite, Prisma, Stripe. Ship: Docker, nginx, Cloudflare, Git, GitHub. Learning next: C#, C++, Unreal Engine, After Effects, Java and Lua.">
+  </picture>
+</p>
 
-## ❯ Tech stack
+<br>
 
-**Languages & databases**
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/activity-phone.svg">
+    <img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/activity.svg" width="100%" alt="A year of building: my contributions on GitHub over the last 12 months, my streak and the languages I write, redrawn through the day.">
+  </picture>
+</p>
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=58a6ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=58a6ff)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=58a6ff)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=58a6ff)
-![PHP](https://img.shields.io/badge/PHP-0d1117?style=for-the-badge&logo=php&logoColor=58a6ff)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=58a6ff)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/github-snake.svg" width="100%" alt="A snake eating its way through my contribution calendar.">
+  </picture>
+</p>
 
-**Tools**
+<br>
 
-![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=79c0ff)
-![Trello](https://img.shields.io/badge/Trello-0d1117?style=for-the-badge&logo=trello&logoColor=79c0ff)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=79c0ff)
-
-**Up next**
-
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=a5d6ff)
-![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=a5d6ff)
-![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=a5d6ff)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0d1117?style=for-the-badge&logo=unrealengine&logoColor=a5d6ff)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=a5d6ff)
-![Lua](https://img.shields.io/badge/Lua-0d1117?style=for-the-badge&logo=lua&logoColor=a5d6ff)
-![After Effects](https://img.shields.io/badge/After_Effects-0d1117?style=for-the-badge&logo=adobeaftereffects&logoColor=a5d6ff)
-
-## ❯ GitHub stats
-
-<div align="center">
-
-<img height="160" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Leoelo4&theme=transparent&hide_border=true&background=0d1117&ring=58a6ff&fire=1f6feb&currStreakNum=79c0ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=8b949e&dates=6e7681&border=30363d&card_width=495"/>
-<img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Leoelo4&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff&border_radius=12&count_private=true"/>
-
-<img height="150" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leoelo4&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_radius=12&langs_count=6"/>
-<img width="525" alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Leoelo4&theme=github_dark"/>
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/output/github-snake.svg" />
-</picture>
-
-<img src="/footer.svg" alt="leo@xleo:~$ echo thanks for stopping by" width="100%"/>
+<p align="center">
+  <a href="https://xleo.dev/contact/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/end-phone.svg">
+      <img src="assets/end.svg" width="100%" alt="Got an idea? Say hello.">
+    </picture>
+  </a>
+</p>
