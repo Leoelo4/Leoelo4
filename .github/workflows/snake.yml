@@ -1,42 +1,57 @@
-name: GitHub Snake Game
+name: Refresh the profile pictures
 
 on:
-  # Schedule the workflow to run daily at midnight UTC
   schedule:
-    - cron: "0 0 * * *"
-  # Allow manual triggering of the workflow
-  workflow_dispatch:
-  # Trigger the workflow on pushes to the main branch
+    - cron: "17 */6 * * *" # four times a day
+  workflow_dispatch: # or by hand, from the Actions tab
   push:
     branches:
       - main
+
+permissions:
+  contents: write # to save the pictures on the "output" branch
+
+concurrency: # one at a time
+  group: profile-pictures
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      # Step 1: Checkout the repository
-      - name: Checkout Repository
-        uses: actions/checkout@v3
-      # Step 2: Generate the snake animations
-      - name: Generate GitHub Contributions Snake Animations
-        uses: Platane/snk@v3
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
         with:
-          # GitHub username to generate the animation for
+          node-version: 22
+
+      # the snake, in the XLeo blues
+      - uses: Platane/snk@v3
+        with:
           github_user_name: ${{ github.repository_owner }}
-          # Define the output files and their configurations
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-            dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            dist/github-snake.svg?color_snake=#0b2540&color_dots=#e3edf4,#bfe3fb,#7acaff,#1976c9,#0a5296
+            dist/github-snake-dark.svg?color_snake=#ffffff&color_dots=#14212c,#0a5296,#1976c9,#4aa9ee,#7acaff
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # Step 3: Deploy the generated files to the 'output' branch
-      - name: Deploy to Output Branch
-        uses: peaceiris/actions-gh-pages@v3
+
+      # the language figures (needs the PROFILE_TOKEN secret; without it the last figures are kept)
+      - run: node tools/languages.mjs
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+
+      # the "From idea to live" panel with its site check, and the "A year of building" panel
+      # (in a folder of their own, because the snake's folder belongs to another user)
+      - run: |
+          mkdir pictures
+          cp dist/*.svg pictures/
+          node tools/code.mjs pictures
+          node tools/activity.mjs "${{ github.repository_owner }}" pictures
+
+      # if anything above fails nothing is published, so the last good pictures stay up
+      - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
+          publish_dir: ./pictures
           publish_branch: output
-          # Optionally, you can set a custom commit message
-          commit_message: "Update snake animation [skip ci]"
+          commit_message: "Update profile pictures [skip ci]"
