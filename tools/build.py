@@ -136,19 +136,19 @@ def icon(name, x, y, s, c, sw=2): return f'<path transform="translate({n(x)} {n(
 
 
 # ── the panel at the top ────────────────────────────────────────────
-HERO_CSS = ('.x1{animation:up 1s cubic-bezier(.2,.8,.2,1) backwards}.x2{animation:down 1s .12s cubic-bezier(.2,.8,.2,1) backwards}'
+# It is the first thing on the page, so the words are there from the first frame. Only the shapes round them move in.
+HERO_CSS = ('.x1{animation:up .7s cubic-bezier(.2,.8,.2,1) backwards}.x2{animation:down .7s .06s cubic-bezier(.2,.8,.2,1) backwards}'
             '@keyframes up{from{transform:translate(-280px,-560px)}}@keyframes down{from{transform:translate(280px,-560px)}}'
-            '.w{animation:w .8s cubic-bezier(.2,.8,.2,1) backwards}@keyframes w{from{opacity:0;transform:translateY(28px)}}'
-            '.c{animation:c .7s cubic-bezier(.2,.8,.2,1) backwards}@keyframes c{from{opacity:0;transform:translateX(60px)}}'
+            '.c{animation:c .6s cubic-bezier(.2,.8,.2,1) backwards}@keyframes c{from{transform:translateX(44px)}}'
             '.s{animation:s 9s 1.6s linear infinite;opacity:0}@keyframes s{0%{opacity:.6;transform:translateY(0)}18%,to{opacity:.6;transform:translateY(var(--t))}}.s2{animation-delay:3.4s}'
-            # Leo. is written, then filled in
-            '.pen{stroke-dasharray:1;animation:pen 16s linear infinite}@keyframes pen{0%{stroke-dashoffset:1;opacity:1}11%{stroke-dashoffset:0;opacity:1}15%,to{stroke-dashoffset:0;opacity:0}}'
-            '.ink{animation:ink 16s linear infinite}@keyframes ink{0%,9%{opacity:0}14%,97%{opacity:1}to{opacity:0}}'
+            # every so often Leo. is wiped and written again, long after the page has loaded
+            '.pen{stroke-dasharray:1;animation:pen 16s linear infinite}@keyframes pen{0%,54%{stroke-dashoffset:1;opacity:0}55%{stroke-dashoffset:1;opacity:1}66%{stroke-dashoffset:0;opacity:1}70%,to{stroke-dashoffset:0;opacity:0}}'
+            '.ink{animation:ink 16s linear infinite}@keyframes ink{0%,51%{opacity:1}54%,64%{opacity:0}69%,to{opacity:1}}'
             '.g{animation:g 10s 2.6s linear infinite;opacity:0}@keyframes g{0%{opacity:1;transform:none}11%,to{opacity:1;transform:translateX(560px)}}.g1{animation-delay:2.75s}.g2{animation-delay:2.9s}'
             '.q0,.q2{transform-box:fill-box;transform-origin:center}' + kf('q0', 10, [(0, 'transform:none|' + SPRING), (.9, 'transform:rotate(180deg)|step-end'), (.91, 'transform:none'), (10, 'transform:none')], delay=3)
             + '.q1{stroke-dasharray:1;' + 'animation:q1 10s 3.6s ease-in-out infinite}@keyframes q1{0%{stroke-dashoffset:1}14%,to{stroke-dashoffset:0}}'
             + kf('q2', 10, [(0, 'transform:none|cubic-bezier(.2,.7,.4,1)'), (.45, 'transform:translateY(-11px) rotate(-22deg)|cubic-bezier(.6,0,.8,.4)'), (.9, 'transform:none|ease-out'), (1.1, 'transform:translateY(-3px) rotate(5deg)|ease-in'), (1.3, 'transform:none'), (10, 'transform:none')], delay=4.4) +
-            '.d1{animation-delay:.25s}.d2{animation-delay:.35s}.d3{animation-delay:.5s}.k1{animation-delay:.55s}.k2{animation-delay:.67s}.k3{animation-delay:.79s}')
+            '.k2{animation-delay:.05s}.k3{animation-delay:.1s}')
 FACTS = [('x', 'Founder of XLeo', 'My web design business', SKY), ('screen', 'IT Systems &', '+Operations Engineer', SKY), ('cap', 'First class graduate', 'Software Engineering', SKY)]
 
 
@@ -181,15 +181,15 @@ def hero(name, w, h, x, big, phone):
     body += f'<g clip-path="url(#p)"><path fill="{INK}" d="M0 0h{w}v{h}H0z"/>' + xs
     body += ''.join(f'<g clip-path="url(#{c})"><rect class="s {k}" x="{bx[0]}" y="{bx[1] - 180}" width="{bx[2]}" height="180" fill="url(#l)" style="--t:{bx[3] + 200}px"/></g>' for c, k in (('b', ''), ('b2', 's2')))
     if phone:
-        body += '<g class="w">' + T('Full-stack developer', 16.5, x, 52) + '</g>'
-        body += '<g class="w d1">' + T('Hi, I’m', 68, x, 138) + '</g>' + signed(88, x - 2, 214)
-        body += '<g class="w d3">' + T('I design, build and look after', 19, x, 290, w=500) + T('websites for local businesses.', 19, x, 316, w=500) + '</g>'
+        body += T('Full-stack developer', 16.5, x, 52)
+        body += T('Hi, I’m', 68, x, 138) + signed(88, x - 2, 214)
+        body += T('I design, build and look after', 19, x, 290, w=500) + T('websites for local businesses.', 19, x, 316, w=500)
         body += facts(x, 344, w - 2 * x, 66, 6, 18.5, 15.5)
     else:
         a, aw = text('Full-stack developer', 17, x, 74)
-        body += '<g class="w">' + a + T('North Devon', 17, x + aw + 16, 74, DIM, w=400) + '</g>'
-        body += '<g class="w d1">' + T('Hi, I’m', big, x - 4, 190) + '</g>' + signed(big * 1.28, x - 6, 292)
-        body += '<g class="w d3">' + T('I design, build and look after', 20, x, 352, w=500) + T('websites for local businesses.', 20, x, 380, w=500) + '</g>'
+        body += a + T('North Devon', 17, x + aw + 16, 74, DIM, w=400)
+        body += T('Hi, I’m', big, x - 4, 190) + signed(big * 1.28, x - 6, 292)
+        body += T('I design, build and look after', 20, x, 352, w=500) + T('websites for local businesses.', 20, x, 380, w=500)
         body += facts(530, 101, 280, 70, 6, 18.5, 15.5)
     save(name, w, h, body + '</g>', HERO_CSS, 'Hi, I’m Leo. I design, build and look after websites for local businesses.')
 
