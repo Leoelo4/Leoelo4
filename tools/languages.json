@@ -1,0 +1,11 @@
+{
+  "measured": "2026-12-25",
+  "note": "share of the code in my own projects, public and private",
+  "share": {
+    "JavaScript": 48,
+    "CSS": 19,
+    "TypeScript": 18,
+    "HTML": 13,
+    "Other": 2
+  }
+}
