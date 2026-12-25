@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://xleo.dev"><picture><source media="(max-width: 600px)" srcset="assets/link-site-phone.svg"><img src="assets/link-site.svg" alt="My website: xleo.dev"></picture></a>
-  <a href="mailto:xleo.dev@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/link-email-phone.svg"><img src="assets/link-email.svg" alt="Email me: xleo.dev@gmail.com"></picture></a>
-  <a href="https://xleo.dev/website-check/"><picture><source media="(max-width: 600px)" srcset="assets/link-check-phone.svg"><img src="assets/link-check.svg" alt="Free website check: how fast is yours?"></picture></a>
+  <a href="https://xleo.dev"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-site-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-site.svg" alt="My website: xleo.dev"></picture></a>
+  <a href="mailto:xleo.dev@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-email-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-email.svg" alt="Email me: xleo.dev@gmail.com"></picture></a>
+  <a href="https://xleo.dev/website-check/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-check-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-check.svg" alt="Free website check: how fast is yours?"></picture></a>
 </p>
 
 <p align="center">
@@ -22,25 +22,25 @@
 
 <h3>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/title-work-dark.svg">
-    <img src="assets/title-work-light.svg" alt="Sites that earn attention.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/title-work-dark.svg">
+    <img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/title-work-light.svg" alt="Sites that earn attention.">
   </picture>
 </h3>
 
 Two North Devon businesses, live right now, and the portal I built so their owners can ask for changes and see what's happening.
 
 <p align="center">
-  <a href="https://mmmbacon.co.uk/"><img src="assets/sandwich.svg" width="420" alt="The Sandwich Shop, a takeaway in Ilfracombe: a menu, live opening hours and online ordering."></a>
-  <a href="https://www.studiotwenty.co.uk/"><img src="assets/studio20.svg" width="420" alt="Studio 20, a gym in Ilfracombe: classes, memberships and an area for staff."></a>
-  <a href="https://xleo.dev/client-portal/"><picture><source media="(max-width: 600px)" srcset="assets/portal-phone.svg"><img src="assets/portal.svg" width="844" alt="Client portal: every client gets a login to ask for changes, check their website is online and read a monthly report. Node, Express, SQLite and Stripe. Example client shown."></picture></a>
+  <a href="https://mmmbacon.co.uk/"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/sandwich.svg" width="420" alt="The Sandwich Shop, a takeaway in Ilfracombe: a menu, live opening hours and online ordering."></a>
+  <a href="https://www.studiotwenty.co.uk/"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/studio20.svg" width="420" alt="Studio 20, a gym in Ilfracombe: classes, memberships and an area for staff."></a>
+  <a href="https://xleo.dev/client-portal/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/portal-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/portal.svg" width="844" alt="Client portal: every client gets a login to ask for changes, check their website is online and read a monthly report. Node, Express, SQLite and Stripe. Example client shown."></picture></a>
 </p>
 
 <br>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/stack-phone.svg">
-    <img src="assets/stack.svg" width="100%" alt="One person, start to finish. Design: Figma, HTML, CSS, GSAP, Three.js. Build: JavaScript, TypeScript, React, Next.js, Node.js, Python, PHP. Store: PostgreSQL, MySQL, SQLite, Prisma, Stripe. Ship: Docker, nginx, Cloudflare, Git, GitHub. Learning next: C#, C++, Unreal Engine, After Effects, Java and Lua.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/stack-phone.svg">
+    <img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/stack.svg" width="100%" alt="One person, start to finish. Design: Figma, HTML, CSS, GSAP, Three.js. Build: JavaScript, TypeScript, React, Next.js, Node.js, Python, PHP. Store: PostgreSQL, MySQL, SQLite, Prisma, Stripe. Ship: Docker, nginx, Cloudflare, Git, GitHub. Learning next: C#, C++, Unreal Engine, After Effects, Java and Lua.">
   </picture>
 </p>
 
@@ -65,8 +65,8 @@ Two North Devon businesses, live right now, and the portal I built so their owne
 <p align="center">
   <a href="https://xleo.dev/contact/">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/end-phone.svg">
-      <img src="assets/end.svg" width="100%" alt="Got an idea? Say hello.">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/end-phone.svg">
+      <img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/end.svg" width="100%" alt="Got an idea? Say hello.">
     </picture>
   </a>
 </p>
