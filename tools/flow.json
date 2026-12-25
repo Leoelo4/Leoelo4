@@ -1,5 +1,9 @@
 {
   "link-site": 0.26,
   "link-email": 0.32,
-  "link-check": 0.38
+  "link-check": 0.38,
+  "title-work": 0.56,
+  "sandwich": 0.62,
+  "studio20": 0.68,
+  "portal": 0.74
 }
