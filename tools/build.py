@@ -9,7 +9,7 @@ the same everywhere without loading a font. Each picture has a wide version and 
       GEIST_MONO  folder with GeistMono-Medium.woff2
       SHOTS       folder with the client site pictures (the website's images/work)
 """
-import base64, io, json, os, sys
+import base64, io, json, os, re, sys
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 from PIL import Image
@@ -94,6 +94,29 @@ def arrow(x, y, q, s, c, sw=2): return f'<svg x="{n(x)}" y="{n(y)}" width="{q}" 
 
 
 STILL = '@media (prefers-reduced-motion:reduce){*{animation:none!important}}'
+
+
+def compact(svg):
+    """The same shapes in fewer characters: each point is written as the step from the last one. Exact, nothing is rounded."""
+    def one(m):
+        d = m[1]
+        if re.search(r'[^MLQHVZ\d\s.-]|\.\d\d', d): return m[0]
+        out, x, y, sx, sy = '', 0, 0, 0, 0
+        def nums(vs):
+            o = ''
+            for v in vs:
+                t = re.sub(r'^(-?)0\.', r'\1.', re.sub(r'\.0$', '', f'{v / 10:.1f}'))
+                o += ('' if not o or t[0] == '-' else ' ') + t
+            return o
+        for c, a in re.findall(r'([MLQHVZ])([^MLQHVZ]*)', d):
+            v = [round(float(t) * 10) for t in re.findall(r'-?[\d.]+', a)]
+            if c == 'Z': out += 'z'; x, y = sx, sy; continue
+            if c == 'H': out += 'h' + nums([v[0] - x]); x = v[0]; continue
+            if c == 'V': out += 'v' + nums([v[0] - y]); y = v[0]; continue
+            out += c.lower() + nums([t - (y if i % 2 else x) for i, t in enumerate(v)]); x, y = v[-2:]
+            if c == 'M': sx, sy = x, y
+        return f' d="{out}"'
+    return re.sub(r' d="([^"]+)"', one, svg)
 
 
 def save(name, w, h, body, css='', title=''):
@@ -191,7 +214,7 @@ def hero(name, w, h, x, big, phone):
         body += T('Hi, I’m', big, x - 4, 190) + signed(big * 1.28, x - 6, 292)
         body += T('I design, build and look after', 20, x, 352, w=500) + T('websites for local businesses.', 20, x, 380, w=500)
         body += facts(530, 101, 280, 70, 6, 18.5, 15.5)
-    save(name, w, h, body + '</g>', HERO_CSS, 'Hi, I’m Leo. I design, build and look after websites for local businesses.')
+    save(name, w, h, compact(body + '</g>'), HERO_CSS, 'Hi, I’m Leo. I design, build and look after websites for local businesses.')
 
 
 hero('hero', 846, 430, 42, 98, False)
