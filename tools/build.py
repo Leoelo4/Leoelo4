@@ -120,6 +120,7 @@ def compact(svg):
 
 
 def save(name, w, h, body, css='', title=''):
+    body = compact(body)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{title}">'
            f'<title>{title}</title><style>{css}{STILL}</style>{body}</svg>')
     with open(os.path.join(OUT, name + '.svg'), 'w', encoding='utf-8', newline='\n') as f: f.write(svg)
@@ -214,7 +215,7 @@ def hero(name, w, h, x, big, phone):
         body += T('Hi, I’m', big, x - 4, 190) + signed(big * 1.28, x - 6, 292)
         body += T('I design, build and look after', 20, x, 352, w=500) + T('websites for local businesses.', 20, x, 380, w=500)
         body += facts(530, 101, 280, 70, 6, 18.5, 15.5)
-    save(name, w, h, compact(body + '</g>'), HERO_CSS, 'Hi, I’m Leo. I design, build and look after websites for local businesses.')
+    save(name, w, h, body + '</g>', HERO_CSS, 'Hi, I’m Leo. I design, build and look after websites for local businesses.')
 
 
 hero('hero', 846, 430, 42, 98, False)
