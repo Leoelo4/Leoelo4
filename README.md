@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://xleo.dev"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-site-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-site.svg" alt="My website: xleo.dev"></picture></a>
-  <a href="mailto:xleo.dev@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-email-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-email.svg" alt="Email me: xleo.dev@gmail.com"></picture></a>
+  <a href="mailto:hi@xleo.dev"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-email-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-email.svg" alt="Email me: hi@xleo.dev"></picture></a>
   <a href="https://xleo.dev/website-check/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-check-phone.svg"><img src="https://raw.githubusercontent.com/Leoelo4/Leoelo4/main/assets/link-check.svg" alt="Free website check: how fast is yours?"></picture></a>
 </p>
 

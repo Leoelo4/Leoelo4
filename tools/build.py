@@ -237,7 +237,7 @@ hero('hero-phone', 360, 580, 20, 68, True)
 
 # ── three links under it ────────────────────────────────────────────
 LINKS = ['link-site', 'link-email', 'link-check']
-for name, label, value, c, corner in [('link-site', 'My website', 'xleo.dev', B1, dict(tl=18)), ('link-email', 'Email me', 'xleo.dev@gmail.com', B2, {}), ('link-check', 'Free website check', 'How fast is yours?', B3, dict(br=18))]:
+for name, label, value, c, corner in [('link-site', 'My website', 'xleo.dev', B1, dict(tl=18)), ('link-email', 'Email me', 'hi@xleo.dev', B2, {}), ('link-check', 'Free website check', 'How fast is yours?', B3, dict(br=18))]:
     for suffix, w in (('', 278), ('-phone', 360)):
         save(name + suffix, w, 84, poly(cut(0, 0, w, 84, **corner), c) + T(label, 15, 22, 33, '#fff', w=500) + T(value, 20, 22, 60) + arrow(w - 50, 25, 34, 22, '#fff') + f'<defs><linearGradient id="h"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="p">{poly(cut(0, 0, w, 84, **corner), c)}</clipPath></defs><g clip-path="url(#p)"><path class="h" fill="url(#h)" d="M-150 0h110l-40 84h-110z"/></g>', fly(34, 1.2 + LINKS.index(name) * .5) + kf('h', 6, [(0, 'transform:none|linear'), (.75, move(w + 190)), (6, move(w + 190))], delay=.8 + LINKS.index(name) * .5), f'{label}: {value}')
 
